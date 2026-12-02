@@ -9,3 +9,14 @@ export interface Plan {
 }
 export interface Step { number: string; title: string; text: string }
 export interface Faq { question: string; answer: string }
+
+export interface SolutionItem { name: string; text: string; image: string; alt: string; href: string }
+export interface BranchSection {
+  eyebrow: string; title: string; text: string; points: string[]
+  href: string; image: string; alt: string
+}
+
+export interface AboutContent {
+  eyebrow: string; title: string; text: string
+  points: string[]; image: string; alt: string
+}
