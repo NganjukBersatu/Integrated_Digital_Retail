@@ -1,7 +1,13 @@
 <script setup lang="ts">
-import HelloWorld from './components/HelloWorld.vue'
+import AppNavbar from './components/AppNavbar.vue'
+import AppFooter from './components/AppFooter.vue'
+import HomeView from './views/HomeView.vue'
 </script>
 
 <template>
-  <HelloWorld />
+  <AppNavbar />
+  <main>
+    <HomeView />
+  </main>
+  <AppFooter />
 </template>
