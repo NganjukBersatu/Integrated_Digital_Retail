@@ -2,12 +2,13 @@ import type { DemoTab, Faq, Highlight, Plan, Slide, Step } from '../types'
 import imgRestoran from '../assets/foto/IDR-restoran.png'
 import imgTablet from '../assets/foto/IDR-tabletkasir.png'
 import imgDashboard from '../assets/foto/IDR-dashboard.png'
+import imgLaptop from '../assets/foto/IDR-laptopdashboardkuning.png'
 import imgDapur from '../assets/foto/IDR-karyawanbagiandapur.png'
 import imgQris from '../assets/foto/IDR-pelangganscanqrisdikasir.png'
 import imgCafe from '../assets/foto/IDR-cafe.png'
-import imgKasirBakery from '../assets/foto/IDR-kasirbakery.png'
+import imgPelayanan from '../assets/foto/IDR-kasirdanpelanggananglebelakangkasir.png'
+import imgKasirCatat from '../assets/foto/IDR-kasirmencatatpesananpelanggan.png'
 import imgPeralatan from '../assets/foto/IDR-peralatanlengkapkasir.png'
-import imgLaptop from '../assets/foto/IDR-laptopdashboardkuning.png'
 
 export const slides: Slide[] = [
   { image: imgRestoran, badge: 'IDR — Integrated Digital Retail', title: 'Satu aplikasi kasir untuk semua kebutuhan usaha', text: 'Kasir, pembayaran, dan laporan terhubung dalam satu sistem, dari toko kecil sampai banyak cabang.' },
@@ -16,7 +17,7 @@ export const slides: Slide[] = [
   { image: imgDapur, badge: 'Makanan dan minuman', title: 'Dapur, meja, dan kasir berjalan serempak', text: 'Pesanan tercatat rapi sehingga tim bisa fokus melayani.' },
   { image: imgQris, badge: 'Pembayaran', title: 'Terima QRIS dan semua cara bayar di satu kasir', text: 'Pelanggan membayar dengan cara favorit, transaksi langsung tercatat.' },
   { image: imgCafe, badge: 'Kafe dan bakery', title: 'Antrean ramai tetap terlayani dengan tenang', text: 'Kasir cepat dan struk otomatis untuk kafe, bakery, dan toko roti.' },
-  { image: imgKasirBakery, badge: 'Pelayanan', title: 'Layani pelanggan lebih ramah, tanpa repot mencatat', text: 'Catat pesanan dan struk dengan cepat agar senyum tetap di wajah pelanggan.' },
+  { image: imgPelayanan, badge: 'Pelayanan', title: 'Layani pelanggan lebih ramah, tanpa repot mencatat', text: 'Catat pesanan dan struk dengan cepat agar senyum tetap di wajah pelanggan.' },
 ]
 
 export const highlights: Highlight[] = [
@@ -37,8 +38,8 @@ export const highlights: Highlight[] = [
 ]
 
 export const demoTabs: DemoTab[] = [
-  { label: 'Kasir', title: 'Kasir', image: imgTablet, alt: 'Kasir mencatat pesanan di tablet', steps: ['Pilih atau scan produk', 'Pilih pembayaran: tunai, QRIS, kartu, e-wallet', 'Cetak struk atau kirim lewat WhatsApp'] },
-  { label: 'Struk', title: 'Struk', image: imgPeralatan, alt: 'Printer struk dan peralatan kasir', steps: ['Pilih cara kirim struk: cetak atau WhatsApp', 'Catat pelanggan agar riwayat belanja tersimpan', 'Beri diskon untuk pelanggan member'] },
+  { label: 'Kasir', title: 'Kasir', image: imgKasirCatat, alt: 'Kasir mencatat pesanan pelanggan di tablet', steps: ['Pilih atau scan produk', 'Pilih pembayaran: tunai, QRIS, kartu, e-wallet', 'Cetak struk atau kirim lewat WhatsApp'] },
+  { label: 'Struk', title: 'Struk', image: imgPeralatan, alt: 'Printer struk dan peralatan kasir lengkap', steps: ['Pilih cara kirim struk: cetak atau WhatsApp', 'Catat pelanggan agar riwayat belanja tersimpan', 'Beri diskon untuk pelanggan member'] },
   { label: 'Laporan', title: 'Laporan', image: imgLaptop, alt: 'Dashboard laporan IDR di laptop', wide: true, steps: ['Buka dashboard', 'Pilih periode: 7 hari sampai 1 tahun', 'Lihat produk terlaris dan aktivitas terbaru'] },
   { label: 'Multi cabang', title: 'Multi cabang', image: imgRestoran, alt: 'Pelayan di restoran ramai', steps: ['Tambahkan outlet', 'Atur hak akses pemilik, admin, kasir', 'Pantau laporan gabungan semua cabang'] },
 ]
