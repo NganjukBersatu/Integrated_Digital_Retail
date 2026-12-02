@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  /* Kuning (brand utama) */
+  --color-primary-50: #fffde6;
+  --color-primary-100: #fff9b8;
+  --color-primary-300: #fff066;
+  --color-primary-500: #f5e100;
+  --color-primary-600: #dcca00;
+  --color-primary-700: #b8a800;
+
+  /* Hitam / gelap (tombol, logo, teks utama, overlay) */
+  --color-dark-900: #0f0f0f;
+  --color-dark-800: #1a1a1a;
+  --color-dark-700: #2b2b2b;
+  --color-dark-500: #555555;
+
+  /* Netral (background, border, teks sekunder) */
+  --color-neutral-50: #fafafa;
+  --color-neutral-100: #f3f3f3;
+  --color-neutral-200: #e5e5e5;
+  --color-neutral-400: #a3a3a3;
+}
