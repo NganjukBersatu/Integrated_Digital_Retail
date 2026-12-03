@@ -1,5 +1,5 @@
 import type { AboutContent } from '../types'
-import imgKasir from '../assets/foto/IDR-kasirbakery.png'
+import imgKasir from '../assets/foto/IDR-kasirbakery.webp'
 
 export const about: AboutContent = {
   eyebrow: 'Tentang IDR',
