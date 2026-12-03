@@ -1,8 +1,8 @@
 import type { BranchSection, SolutionItem } from '../types'
-import imgRestoran from '../assets/foto/IDR-restoran.png'
-import imgCafe from '../assets/foto/IDR-cafe.png'
-import imgBakery from '../assets/foto/IDR-bakery.png'
-import imgDashboard from '../assets/foto/IDR-dashboard.png'
+import imgRestoran from '../assets/foto/IDR-restoran.webp'
+import imgCafe from '../assets/foto/IDR-cafe.webp'
+import imgBakery from '../assets/foto/IDR-bakery.webp'
+import imgDashboard from '../assets/foto/IDR-dashboard.webp'
 
 export const solutions: SolutionItem[] = [
   { name: 'Restoran', text: 'Catat pesanan per meja, teruskan ke dapur, lalu selesaikan pembayaran di kasir yang sama.', image: imgRestoran, alt: 'Restoran', href: '/solusi/restoran' },

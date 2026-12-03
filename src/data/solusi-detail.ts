@@ -1,14 +1,14 @@
 import { Coffee, MessageCircle, Package, Printer, QrCode, Receipt, ScanBarcode, Tag, TrendingUp, Utensils, Wheat, Zap } from 'lucide-vue-next'
 import type { RelatedItem, SolutionDetail } from '../types'
-import imgRestoran from '../assets/foto/IDR-restoran.png'
-import imgMeja from '../assets/foto/IDR-karyawanmengantarpesanandimejapelanggan.png'
-import imgJamRamai from '../assets/foto/IDR-karyawanperjalananmengantarpesanan.png'
-import imgCafe from '../assets/foto/IDR-cafe.png'
-import imgKasirCatat from '../assets/foto/IDR-kasirmencatatpesananpelanggan.png'
-import imgTablet from '../assets/foto/IDR-tabletkasir.png'
-import imgBakery from '../assets/foto/IDR-bakery.png'
-import imgKasirBakery from '../assets/foto/IDR-kasirbakery.png'
-import imgPeralatan from '../assets/foto/IDR-peralatanlengkapkasir.png'
+import imgRestoran from '../assets/foto/IDR-restoran.webp'
+import imgMeja from '../assets/foto/IDR-karyawanmengantarpesanandimejapelanggan.webp'
+import imgJamRamai from '../assets/foto/IDR-karyawanperjalananmengantarpesanan.webp'
+import imgCafe from '../assets/foto/IDR-cafe.webp'
+import imgKasirCatat from '../assets/foto/IDR-kasirmencatatpesananpelanggan.webp'
+import imgTablet from '../assets/foto/IDR-tabletkasir.webp'
+import imgBakery from '../assets/foto/IDR-bakery.webp'
+import imgKasirBakery from '../assets/foto/IDR-kasirbakery.webp'
+import imgPeralatan from '../assets/foto/IDR-peralatanlengkapkasir.webp'
 
 export const solutionDetails: SolutionDetail[] = [
   {

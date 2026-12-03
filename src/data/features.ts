@@ -12,9 +12,10 @@ import {
   Users,
   WifiOff,
 } from 'lucide-vue-next'
-import tabletKasir from '@/assets/foto/IDR-tabletkasir.png'
-import laporanPenjualan from '@/assets/foto/IDR-laptopdashboardkuning.png'
+import tabletKasir from '@/assets/foto/IDR-tabletkasir.webp'
+import laporanPenjualan from '@/assets/foto/IDR-laptopdashboardkuning.webp'
 import type { Feature, FeatureHighlightData } from '@/types/feature'
+import kasir from '@/assets/foto/IDR-kasirbakery.webp'
 
 export const mainFeatures: Feature[] = [
   {
@@ -124,7 +125,7 @@ export const featureHighlights: FeatureHighlightData[] = [
       'Printer thermal 58 mm dan 80 mm',
       'Tetap bisa berjualan saat internet mati',
     ],
-    image: { src: tabletKasir, alt: 'Tablet kasir IDR' },
+image: { src: kasir, alt: 'Kasir bakery melayani pelanggan' },
   },
   {
     id: 'laporan',

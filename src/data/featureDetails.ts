@@ -19,7 +19,7 @@ export const featurePath = (slug: string) => `/fitur/${slug}`
 
 /* ---------- Gambar ---------- */
 // Semua file di src/assets/foto dibaca otomatis. Key di bawah = kode gambar di desain.
-const files = import.meta.glob('../assets/foto/*.{png,jpg,jpeg,webp}', {
+const files = import.meta.glob('../assets/foto/*.{webp,webp,jpeg,webp}', {
   eager: true,
   import: 'default',
 }) as Record<string, string>
@@ -29,20 +29,20 @@ const urlByFile: Record<string, string> = Object.fromEntries(
 )
 
 const photoFile: Record<string, string> = {
-  tb: 'IDR-tabletkasir.png', // tablet kasir di meja marmer (sudah kamu punya)
-  '4': 'IDR-laptopdashboardkuning.png', // laptop dashboard kuning (sudah kamu punya)
-  cf: 'IDR-kasirkafe.jpg', // kasir kafe + printer + mesin kartu
-  bk: 'IDR-kasirbakery.jpg', // kasir bakery melayani pelanggan
-  qr: 'IDR-qris.jpg', // bayar QRIS dari ponsel
-  pay: 'IDR-pembayaran.jpg', // kasir kafe, layar tablet + printer (16:9)
-  b: 'IDR-kasirtablet.jpg', // close-up kasir wanita memakai tablet
-  kt: 'IDR-dapur.jpg', // dapur restoran
-  db: 'IDR-laptopdashboard.jpg', // laptop dashboard biru
-  sv: 'IDR-pelayan.jpg', // pelayan mengantar kopi
-  rs: 'IDR-stafrestoran.jpg', // staf di restoran ramai
-  '7': 'IDR-multiperangkat.jpg', // dashboard di monitor + tablet
-  '0': 'IDR-dashboardimpor.jpg', // tampilan dashboard IDR kuning-hitam
-  pr: 'IDR-printer.jpg', // tablet kasir + printer + mesin kartu
+  tb: 'IDR-tabletkasir.webp',
+  '4': 'IDR-laptopdashboardkuning.webp',
+  cf: 'IDR-kasirdanpelanggananglebelakangkasir.webp',
+  bk: 'IDR-kasirbakery.webp',
+  qr: 'IDR-pelangganscanqrisdikasir.webp',
+  pay: 'IDR-kasirdanpelanggananglebelakangkasir.webp',
+  b: 'IDR-kasirmencatatpesananpelanggan.webp',
+  kt: 'IDR-karyawanbagiandapur.webp',
+  db: 'IDR-dashboard.webp',
+  sv: 'IDR-karyawanmengantarpesanandimejapelanggan.webp',
+  rs: 'IDR-karyawanperjalananmengantarpesanan.webp',
+  '7': 'IDR-multiperangkat.webp',
+  '0': 'IDR-dashboardkuning.webp',
+  pr: 'IDR-peralatanlengkapkasir.webp',
 }
 
 export const imgSrc = (key: string): string => {

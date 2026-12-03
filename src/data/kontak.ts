@@ -1,5 +1,5 @@
 import type { ContactPageContent } from '../types'
-import imgKasir from '../assets/foto/IDR-kasirmencatatpesananpelanggan.png'
+import imgKasir from '../assets/foto/IDR-kasirmencatatpesananpelanggan.webp'
 
 export const contactPage: ContactPageContent = {
   pill: 'Kontak',

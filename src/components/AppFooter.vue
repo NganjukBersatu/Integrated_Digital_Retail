@@ -3,6 +3,7 @@ import SocialIcon from './SocialIcon.vue'
 import { RouterLink } from 'vue-router'
 import { Mail, MapPin,} from 'lucide-vue-next'
 import { contact, footerColumns, socials } from '../data/site'
+import logo from '@/assets/logo/logo-putih.png'
 
 const year = new Date().getFullYear()
 </script>
@@ -12,7 +13,9 @@ const year = new Date().getFullYear()
     <div class="wrap">
       <div class="grid gap-9 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1.4fr]">
         <div>
-          <span class="font-heading text-2xl font-extrabold tracking-tight">IDR</span>
+         <RouterLink to="/" class="inline-block">
+  <img :src="logo" alt="IDR — Integrated Digital Retail" class="h-8 w-auto" />
+</RouterLink>
           <p class="mt-4 max-w-[280px] text-sm text-soft">
             Integrated Digital Retail. Aplikasi kasir dan manajemen usaha untuk operasional yang lebih terintegrasi.
           </p>
