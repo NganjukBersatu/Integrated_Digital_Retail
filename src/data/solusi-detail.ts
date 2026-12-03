@@ -113,7 +113,7 @@ export const solutionDetails: SolutionDetail[] = [
 ]
 
 export const relatedFeatures: RelatedItem[] = [
-  { icon: Receipt, title: 'Kasir dan struk', text: 'Catat transaksi cepat, cetak struk thermal atau kirim lewat WhatsApp', to: '/fitur' },
-  { icon: Package, title: 'Manajemen stok', text: 'Multi gudang, stok opname, dan pemberitahuan saat stok menipis', to: '/fitur' },
-  { icon: TrendingUp, title: 'Laporan penjualan', text: 'Penjualan harian, produk terlaris, laporan per kasir, dan laba rugi', to: '/fitur' },
+  { icon: Receipt, title: 'Kasir dan struk', text: 'Catat transaksi cepat, cetak struk thermal atau kirim lewat WhatsApp', to: '/fitur/kasir' },
+  { icon: Package, title: 'Manajemen stok', text: 'Multi gudang, stok opname, dan pemberitahuan saat stok menipis', to: '/fitur/stok' },
+  { icon: TrendingUp, title: 'Laporan penjualan', text: 'Penjualan harian, produk terlaris, laporan per kasir, dan laba rugi', to: '/fitur/laporan' },
 ]

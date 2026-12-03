@@ -15,7 +15,7 @@ export const multiBranch: BranchSection = {
   title: 'Kelola lebih dari satu outlet',
   text: 'Semua cabang masuk ke satu dashboard pusat. Pemilik melihat laporan gabungan, kasir hanya membuka bagian miliknya.',
   points: ['Dashboard pusat semua outlet', 'Hak akses pemilik, admin, dan kasir', 'Laporan gabungan per cabang'],
-  href: '#fitur-cabang',
+  href: '/fitur/cabang',
   image: imgDashboard,
   alt: 'Dashboard IDR',
 }

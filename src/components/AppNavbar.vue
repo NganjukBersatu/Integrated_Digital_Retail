@@ -137,7 +137,7 @@ onBeforeUnmount(() => {
               class="w-full basis-full lg:pointer-events-none lg:absolute lg:inset-x-0 lg:top-full lg:w-auto lg:basis-auto lg:pt-2"
               :class="openMenu === item.label ? 'block' : 'hidden'"
             >
-              <div class="lg:mx-auto lg:w-[min(1180px,calc(100%-48px))]">
+              <div class="lg:mx-auto lg:w-[calc(100%-clamp(32px,5vw,96px))]">
                 <div
                   class="pb-3 lg:pointer-events-auto lg:grid lg:max-h-[calc(100vh-110px)] lg:grid-cols-[288px_1fr] lg:overflow-auto lg:rounded-lg lg:border lg:border-line lg:bg-white lg:pb-0 lg:shadow-[0_8px_24px_rgba(0,0,0,0.1)]"
                 >
