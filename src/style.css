@@ -33,7 +33,7 @@
 }
 
 @layer components {
-  .wrap { width: min(1180px, calc(100% - 48px)); margin-inline: auto; }
+  .wrap { width: min(1600px, calc(100% - clamp(32px, 5vw, 96px))); margin-inline: auto; }
   .section { @apply py-10 md:py-20; }
   .lead { @apply mt-4 max-w-xl text-[17px] text-muted; }
   .eyebrow { @apply inline-block border-b-[3px] border-primary-500 pb-[3px] text-[13px] font-semibold uppercase tracking-wider; }
