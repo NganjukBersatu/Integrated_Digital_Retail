@@ -1,8 +1,11 @@
+
 @import "tailwindcss";
 
 @theme {
   --font-sans: 'Inter Variable', system-ui, sans-serif;
   --font-heading: 'Plus Jakarta Sans Variable', 'Inter Variable', sans-serif;
+  --font-display: 'Plus Jakarta Sans Variable', 'Inter Variable', sans-serif;
+
   --color-primary-500: #f5df00;
   --color-primary-600: #e6cd00;
   --color-dark-900: #111111;
@@ -10,6 +13,13 @@
   --color-muted: #55554f;
   --color-line: #e6e6e1;
   --color-soft: #b8b8b2;
+
+  /* Alias warna untuk komponen IDR */
+  --color-idr-yellow: #f5df00;
+  --color-idr-ink: #111111;
+  --color-idr-gray: #55554f;
+  --color-idr-line: #e6e6e1;
+  --color-idr-soft: #f5f5f0;
 }
 
 @layer base {

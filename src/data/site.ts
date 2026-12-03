@@ -3,10 +3,10 @@ import type { FooterColumn, NavLink } from '../types'
 export const navLinks: NavLink[] = [
   { label: 'Beranda', href: '/' },
   { label: 'Fitur', href: '/fitur' },
-  { label: 'Solusi', href: '#solusi' },
-  { label: 'Harga', href: '#harga' },
-  { label: 'Tentang', href: '#tentang' },
-  { label: 'FAQ', href: '#faq' },
+  { label: 'Solusi', href: '/solusi' },
+  { label: 'Harga', href: '/harga' },
+  { label: 'Tentang', href: '/tentang' },
+  { label: 'FAQ', href: '/faq' },
 ]
 
 export const contact = {
@@ -28,18 +28,18 @@ export const footerColumns: FooterColumn[] = [
   {
     title: 'Jelajahi',
     links: [
-      { label: 'Beranda', href: '#beranda' },
-      { label: 'Fitur', href: '#fitur' },
-      { label: 'Solusi', href: '#solusi' },
-      { label: 'Harga', href: '#harga' },
+      { label: 'Beranda', href: '/' },
+      { label: 'Fitur', href: '/fitur' },
+      { label: 'Solusi', href: '/solusi' },
+      { label: 'Harga', href: '/harga' },
     ],
   },
   {
     title: 'Informasi',
     links: [
-      { label: 'Tentang IDR', href: '#tentang' },
-      { label: 'FAQ', href: '#faq' },
-      { label: 'Konsultasi', href: '#kontak' },
+      { label: 'Tentang IDR', href: '/tentang' },
+      { label: 'FAQ', href: '/faq' },
+      { label: 'Konsultasi', href: '/kontak' },
     ],
   },
 ]
