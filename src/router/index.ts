@@ -13,6 +13,12 @@ const router = createRouter({
       // slug tidak dikenal -> balik ke halaman Fitur
       beforeEnter: (to) => isFeatureSlug(String(to.params.slug)) || '/fitur',
     },
+    { path: '/solusi', name: 'solusi', component: () => import('../views/SolusiView.vue') },
+    { path: '/solusi/:slug', name: 'solusi-detail', component: () => import('../views/SolusiDetailView.vue') },
+    { path: '/harga', name: 'harga', component: () => import('../views/HargaView.vue') },
+    { path: '/tentang', name: 'tentang', component: () => import('../views/TentangView.vue') },
+    { path: '/faq', name: 'faq', component: () => import('../views/FaqView.vue') },
+    { path: '/kontak', name: 'kontak', component: () => import('../views/KontakView.vue') },
   ],
   scrollBehavior(to, _from, savedPosition) {
     if (savedPosition) return savedPosition // tombol back: kembali ke posisi semula

@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { Mail, MapPin } from 'lucide-vue-next'
 import SocialIcon from './SocialIcon.vue'
-import { contact, footerColumns, socials } from '../data/site'
 import { RouterLink } from 'vue-router'
+import { Mail, MapPin, MessageCircle } from 'lucide-vue-next'
+import { contact, footerColumns, socials } from '../data/site'
 
 const year = new Date().getFullYear()
 </script>

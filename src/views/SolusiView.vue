@@ -4,6 +4,7 @@ import SectionHead from '../components/SectionHead.vue'
 import CheckList from '../components/CheckList.vue'
 import CtaBand from '../components/CtaBand.vue'
 import { multiBranch, solutions } from '../data/solusi'
+import { RouterLink } from 'vue-router'
 </script>
 
 <template>
@@ -15,12 +16,12 @@ import { multiBranch, solutions } from '../data/solusi'
         text="Pilih jenis usaha untuk melihat bagaimana IDR membantu operasional harian Anda."
       />
       <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        <a
-          v-for="item in solutions"
-          :key="item.href"
-          :href="item.href"
-          class="block overflow-hidden rounded-lg border border-line bg-white transition hover:-translate-y-0.5 hover:border-dark-900"
-        >
+        <RouterLink
+  v-for="item in solutions"
+  :key="item.href"
+  :to="item.href"
+  class="block overflow-hidden rounded-lg border border-line bg-white transition hover:-translate-y-0.5 hover:border-dark-900"
+>
           <img :src="item.image" :alt="item.alt" class="aspect-[16/10] w-full object-cover" />
           <div class="p-[22px]">
             <h3>{{ item.name }}</h3>
@@ -29,7 +30,7 @@ import { multiBranch, solutions } from '../data/solusi'
               Pelajari <ChevronRight :size="16" :stroke-width="2.4" aria-hidden="true" />
             </span>
           </div>
-        </a>
+        </RouterLink>
       </div>
     </div>
   </section>

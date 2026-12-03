@@ -5,9 +5,9 @@ import imgBakery from '../assets/foto/IDR-bakery.png'
 import imgDashboard from '../assets/foto/IDR-dashboard.png'
 
 export const solutions: SolutionItem[] = [
-  { name: 'Restoran', text: 'Catat pesanan per meja, teruskan ke dapur, lalu selesaikan pembayaran di kasir yang sama.', image: imgRestoran, alt: 'Restoran', href: '#solusi-restoran' },
-  { name: 'Kafe', text: 'Kasir cepat, pembayaran QRIS, dan struk digital untuk kafe dan coffee shop.', image: imgCafe, alt: 'Kafe', href: '#solusi-kafe' },
-  { name: 'Bakery', text: 'Catat penjualan harian, pantau stok roti, dan kirim struk dengan cepat.', image: imgBakery, alt: 'Bakery', href: '#solusi-bakery' },
+  { name: 'Restoran', text: 'Catat pesanan per meja, teruskan ke dapur, lalu selesaikan pembayaran di kasir yang sama.', image: imgRestoran, alt: 'Restoran', href: '/solusi/restoran' },
+  { name: 'Kafe', text: 'Kasir cepat, pembayaran QRIS, dan struk digital untuk kafe dan coffee shop.', image: imgCafe, alt: 'Kafe', href: '/solusi/kafe' },
+  { name: 'Bakery', text: 'Catat penjualan harian, pantau stok roti, dan kirim struk dengan cepat.', image: imgBakery, alt: 'Bakery', href: '/solusi/bakery' },
 ]
 
 export const multiBranch: BranchSection = {
