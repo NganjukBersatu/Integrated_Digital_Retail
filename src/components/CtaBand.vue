@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { contact } from '../data/site'
+import { RouterLink } from 'vue-router'
 </script>
 
 <template>
@@ -13,7 +14,7 @@ import { contact } from '../data/site'
           </p>
         </div>
         <div class="flex flex-none flex-col gap-3 sm:flex-row">
-          <a href="#kontak" class="btn btn-dark">Konsultasi gratis</a>
+          <RouterLink to="/kontak" class="btn btn-dark">Konsultasi gratis</RouterLink>
           <a :href="contact.whatsappUrl" target="_blank" rel="noopener" class="btn btn-light">WhatsApp</a>
         </div>
       </div>

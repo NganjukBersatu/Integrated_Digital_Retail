@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { RouterLink } from 'vue-router'
 import { Mail, MapPin, MessageCircle } from 'lucide-vue-next'
 import { contact, footerColumns, socials } from '../data/site'
 
@@ -31,9 +32,14 @@ const year = new Date().getFullYear()
         <div v-for="col in footerColumns" :key="col.title">
           <h4 class="mb-4 font-heading text-[15px] font-bold">{{ col.title }}</h4>
           <div class="grid">
-            <a v-for="l in col.links" :key="l.href" :href="l.href" class="flex min-h-8 items-center text-sm text-soft hover:text-primary-500">
+            <RouterLink
+              v-for="l in col.links"
+              :key="l.label"
+              :to="l.href"
+              class="flex min-h-8 items-center text-sm text-soft hover:text-primary-500"
+            >
               {{ l.label }}
-            </a>
+            </RouterLink>
           </div>
         </div>
 
