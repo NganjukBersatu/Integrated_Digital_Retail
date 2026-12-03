@@ -58,7 +58,7 @@ onBeforeUnmount(stop)
             <a :href="contact.whatsappUrl" target="_blank" rel="noopener" class="btn btn-yellow" :tabindex="i === current ? 0 : -1">
               Jadwalkan konsultasi
             </a>
-            <a href="#harga" class="btn btn-outline" :tabindex="i === current ? 0 : -1">Lihat paket harga</a>
+           <RouterLink to="/harga" class="btn btn-outline" :tabindex="i === current ? 0 : -1">Lihat paket harga</RouterLink>
           </div>
         </div>
       </div>

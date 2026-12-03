@@ -26,14 +26,14 @@ export const highlights: Highlight[] = [
     title: 'Kasir yang cepat dan fleksibel',
     text: 'Catat transaksi, terima berbagai pembayaran, lalu cetak atau kirim struk digital, bahkan saat internet mati.',
     points: ['Tunai, QRIS, kartu, e-wallet, transfer', 'Printer thermal 58 mm dan 80 mm', 'Mode offline tersinkron saat online'],
-    href: '#fitur-kasir',
+    href: '/fitur/kasir', 
   },
   {
     eyebrow: 'Laporan',
     title: 'Ambil keputusan dari laporan yang jelas',
     text: 'Dashboard menampilkan penjualan, transaksi, stok menipis, dan produk terlaris dalam satu layar.',
     points: ['Grafik 7 hari sampai 1 tahun', 'Laporan per kasir dan laba rugi', 'Akses sesuai peran pengguna'],
-    href: '#fitur-laporan',
+    href: '/fitur/laporan',
   },
 ]
 

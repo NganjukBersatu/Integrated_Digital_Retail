@@ -36,8 +36,10 @@ import { RouterLink } from 'vue-router'
         </article>
       </div>
       <p class="mt-7 text-center">
-        <a href="#harga" class="more">Bandingkan semua paket <ChevronRight :size="16" :stroke-width="2.4" aria-hidden="true" /></a>
-      </p>
+  <RouterLink to="/harga" class="more">
+    Bandingkan semua paket <ChevronRight :size="16" :stroke-width="2.4" aria-hidden="true" />
+  </RouterLink>
+</p>
     </div>
   </section>
 </template>

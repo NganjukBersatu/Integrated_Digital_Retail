@@ -12,7 +12,6 @@ import {
   Users,
   WifiOff,
 } from 'lucide-vue-next'
-import tabletKasir from '@/assets/foto/IDR-tabletkasir.webp'
 import laporanPenjualan from '@/assets/foto/IDR-laptopdashboardkuning.webp'
 import type { Feature, FeatureHighlightData } from '@/types/feature'
 import kasir from '@/assets/foto/IDR-kasirbakery.webp'

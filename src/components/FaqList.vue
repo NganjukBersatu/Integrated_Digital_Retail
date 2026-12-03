@@ -18,7 +18,7 @@ import { faqs } from '../data/home'
           <p class="pb-5 pr-10 text-muted">{{ faq.answer }}</p>
         </details>
       </div>
-      <a href="#faq" class="more">Lihat semua pertanyaan <ChevronRight :size="16" :stroke-width="2.4" aria-hidden="true" /></a>
+      <RouterLink to="/faq" class="more">Lihat semua pertanyaan <ChevronRight :size="16" :stroke-width="2.4" aria-hidden="true" /></RouterLink>
     </div>
   </section>
 </template>
