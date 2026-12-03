@@ -3,6 +3,7 @@ import { ChevronRight } from 'lucide-vue-next'
 import CheckList from './CheckList.vue'
 import SectionHead from './SectionHead.vue'
 import { plans } from '../data/home'
+import { RouterLink } from 'vue-router'
 </script>
 
 <template>
@@ -31,7 +32,7 @@ import { plans } from '../data/home'
             <small v-if="plan.unit" class="text-sm font-medium" :class="plan.featured ? 'text-line' : 'text-muted'">{{ plan.unit }}</small>
           </div>
           <CheckList :items="plan.points" class="my-6 flex-1 text-sm" :class="plan.featured && 'text-line'" />
-          <a href="#kontak" class="btn w-full" :class="plan.featured ? 'btn-yellow' : 'btn-light'">{{ plan.cta }}</a>
+          <RouterLink to="/kontak" class="btn w-full" :class="plan.featured ? 'btn-yellow' : 'btn-light'">{{ plan.cta }}</RouterLink>
         </article>
       </div>
       <p class="mt-7 text-center">
