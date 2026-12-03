@@ -5,22 +5,22 @@ export interface Feature {
   title: string
   description: string
   icon: Component
-  to: string
+  to?: string // opsional: kartu manfaat di halaman detail tidak punya link
 }
 
-export interface HighlightImage {
+export interface FeatureImage {
   src: string
   alt: string
-  /** true untuk tangkapan layar UI (rasio 1000/563) */
-  isUi?: boolean
+  kind?: 'photo' | 'ui' | 'wide'
+  isUi?: boolean // tetap didukung untuk data lamamu
 }
 
 export interface FeatureHighlightData {
-  id: string
+  id?: string
   eyebrow: string
   title: string
   description: string
-  points: string[]
-  image: HighlightImage
+  points?: string[]
+  image: FeatureImage
   reverse?: boolean
 }

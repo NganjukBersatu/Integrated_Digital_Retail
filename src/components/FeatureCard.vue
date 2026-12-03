@@ -8,19 +8,42 @@ defineProps<{ feature: Feature }>()
 
 <template>
   <article
-    class="rounded-2xl border border-idr-line bg-white p-7 transition-colors hover:border-idr-ink"
+    class="rounded-lg border border-idr-line bg-white p-7 transition-colors duration-200 hover:border-idr-ink max-[760px]:p-[22px] max-[420px]:p-[18px]"
   >
-    <div class="mb-5 grid size-[46px] place-items-center rounded-lg bg-idr-yellow">
-      <component :is="feature.icon" class="size-[23px]" :stroke-width="1.8" aria-hidden="true" />
+    <!-- Ikon fitur -->
+    <div
+      class="mb-5 grid size-[46px] flex-none place-items-center rounded-lg !bg-idr-yellow"
+    >
+      <component
+        :is="feature.icon"
+        class="size-6 text-idr-ink"
+        :stroke-width="1.8"
+        aria-hidden="true"
+      />
     </div>
-    <h3 class="font-display text-[19px] font-bold leading-[1.3]">{{ feature.title }}</h3>
-    <p class="mt-2 text-[15px] text-idr-gray">{{ feature.description }}</p>
+
+    <!-- Judul fitur -->
+    <h3 class="font-display text-[19px] font-bold leading-[1.3] max-[760px]:text-lg">
+      {{ feature.title }}
+    </h3>
+
+    <!-- Deskripsi fitur -->
+    <p class="mt-2 text-[15px] text-idr-gray">
+      {{ feature.description }}
+    </p>
+
+    <!-- Link pelajari (hanya tampil jika ada tujuan). Di desain tidak berubah saat hover -->
     <RouterLink
+      v-if="feature.to"
       :to="feature.to"
-      class="mt-[18px] inline-flex items-center gap-1 border-b-[3px] border-idr-yellow font-bold"
+      class="mt-[18px] inline-flex items-center gap-1 border-b-[3px] !border-idr-yellow font-bold text-idr-ink"
     >
       Pelajari
-      <ChevronRight class="size-3.5" :stroke-width="2.4" aria-hidden="true" />
+      <ChevronRight
+        class="size-4"
+        :stroke-width="2.4"
+        aria-hidden="true"
+      />
     </RouterLink>
   </article>
 </template>

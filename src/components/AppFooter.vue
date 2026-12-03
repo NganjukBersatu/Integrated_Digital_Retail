@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import SocialIcon from './SocialIcon.vue'
 import { RouterLink } from 'vue-router'
 import { Mail, MapPin, MessageCircle } from 'lucide-vue-next'
 import { contact, footerColumns, socials } from '../data/site'
@@ -20,11 +21,12 @@ const year = new Date().getFullYear()
               v-for="s in socials"
               :key="s.label"
               :href="s.href"
+              :aria-label="`${s.label} IDR`"
               target="_blank"
               rel="noopener"
-              class="grid h-11 place-items-center rounded-md border border-[#444] px-3.5 text-sm hover:border-primary-500 hover:text-primary-500"
+              class="grid size-11 place-items-center rounded-[9px] border border-[#444] hover:border-primary-500 hover:text-primary-500"
             >
-              {{ s.label }}
+              <SocialIcon :name="s.label" />
             </a>
           </div>
         </div>
@@ -33,13 +35,13 @@ const year = new Date().getFullYear()
           <h4 class="mb-4 font-heading text-[15px] font-bold">{{ col.title }}</h4>
           <div class="grid">
             <RouterLink
-              v-for="l in col.links"
-              :key="l.label"
-              :to="l.href"
-              class="flex min-h-8 items-center text-sm text-soft hover:text-primary-500"
-            >
-              {{ l.label }}
-            </RouterLink>
+  v-for="l in col.links"
+  :key="l.label"
+  :to="l.href"
+  class="flex min-h-8 items-center text-sm text-soft hover:text-primary-500"
+>
+  {{ l.label }}
+</RouterLink>
           </div>
         </div>
 
@@ -48,17 +50,17 @@ const year = new Date().getFullYear()
           <ul class="grid gap-2.5 text-sm text-soft">
             <li>
               <a :href="`mailto:${contact.email}`" class="flex gap-3 break-words hover:text-primary-500">
-                <Mail :size="18" class="mt-0.5 shrink-0 text-primary-500" aria-hidden="true" />{{ contact.email }}
+                <Mail :size="18" :stroke-width="1.8" class="mt-0.5 shrink-0 text-primary-500" aria-hidden="true" />{{ contact.email }}
               </a>
             </li>
             <li>
               <a :href="contact.whatsappUrl" target="_blank" rel="noopener" class="flex gap-3 hover:text-primary-500">
-                <MessageCircle :size="18" class="mt-0.5 shrink-0 text-primary-500" aria-hidden="true" />{{ contact.whatsappLabel }}
+                <SocialIcon name="whatsapp" class="mt-0.5 shrink-0 text-primary-500" />{{ contact.whatsappLabel }}
               </a>
             </li>
             <li>
               <a :href="contact.mapsUrl" target="_blank" rel="noopener" class="flex gap-3 hover:text-primary-500">
-                <MapPin :size="18" class="mt-0.5 shrink-0 text-primary-500" aria-hidden="true" />{{ contact.address }}
+                <MapPin :size="18" :stroke-width="1.8" class="mt-0.5 shrink-0 text-primary-500" aria-hidden="true" />{{ contact.address }}
               </a>
             </li>
           </ul>
